@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustration: an MCP hub connecting an LLM to tools and services">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b68df"/>
+      <stop offset="1" stop-color="#7f3ba6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#5b68df" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#5b68df" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" rx="36" fill="#1a1b23"/>
+  <circle cx="400" cy="300" r="280" fill="url(#glow)"/>
+
+  <!-- Orbits -->
+  <circle cx="400" cy="300" r="200" fill="none" stroke="#3a3c4a" stroke-width="2" stroke-dasharray="6 10"/>
+  <circle cx="400" cy="300" r="130" fill="none" stroke="#2c2e3a" stroke-width="2"/>
+
+  <!-- Connections -->
+  <g stroke="url(#g)" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M400 300L400 100"/>
+    <path d="M400 300L573 200"/>
+    <path d="M400 300L573 400"/>
+    <path d="M400 300L400 500"/>
+    <path d="M400 300L227 400"/>
+    <path d="M400 300L227 200"/>
+  </g>
+  <!-- Data packets -->
+  <g fill="#d3d7ff">
+    <circle cx="400" cy="180" r="6"/>
+    <circle cx="510" cy="236" r="6"/>
+    <circle cx="290" cy="364" r="6"/>
+    <circle cx="400" cy="430" r="6"/>
+  </g>
+
+  <!-- Hub -->
+  <circle cx="400" cy="300" r="78" fill="url(#g)"/>
+  <circle cx="400" cy="300" r="78" fill="none" stroke="#d3d7ff" stroke-opacity="0.5" stroke-width="3"/>
+  <text x="400" y="315" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="42" fill="#ffffff">MCP</text>
+
+  <!-- LLM node (top) -->
+  <g transform="translate(400 100)">
+    <circle r="44" fill="#23242e" stroke="url(#g)" stroke-width="3"/>
+    <path d="M0-20l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#d3d7ff"/>
+  </g>
+  <!-- Database (top right) -->
+  <g transform="translate(573 200)">
+    <circle r="40" fill="#23242e" stroke="#3a3c4a" stroke-width="2"/>
+    <ellipse cx="0" cy="-12" rx="18" ry="7" fill="none" stroke="#c9cbdc" stroke-width="4"/>
+    <path d="M-18-12v24c0 4 8 7 18 7s18-3 18-7v-24M-18 0c0 4 8 7 18 7s18-3 18-7" fill="none" stroke="#c9cbdc" stroke-width="4"/>
+  </g>
+  <!-- API / code (bottom right) -->
+  <g transform="translate(573 400)">
+    <circle r="40" fill="#23242e" stroke="#3a3c4a" stroke-width="2"/>
+    <path d="M-10-14l-14 14 14 14M10-14l14 14-14 14" fill="none" stroke="#c9cbdc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Lock / secure (bottom) -->
+  <g transform="translate(400 500)">
+    <circle r="40" fill="#23242e" stroke="#3a3c4a" stroke-width="2"/>
+    <rect x="-16" y="-4" width="32" height="24" rx="5" fill="#c9cbdc"/>
+    <path d="M-10-4v-8a10 10 0 0 1 20 0v8" fill="none" stroke="#c9cbdc" stroke-width="4"/>
+  </g>
+  <!-- Wrench / tool (bottom left) -->
+  <g transform="translate(227 400)">
+    <circle r="40" fill="#23242e" stroke="#3a3c4a" stroke-width="2"/>
+    <path d="M10-18a12 12 0 0 0-14 16l-14 14 6 6 14-14a12 12 0 0 0 16-14l-7 7-6-2-2-6z" fill="#c9cbdc"/>
+  </g>
+  <!-- Doc / service (top left) -->
+  <g transform="translate(227 200)">
+    <circle r="40" fill="#23242e" stroke="#3a3c4a" stroke-width="2"/>
+    <rect x="-14" y="-18" width="28" height="36" rx="4" fill="none" stroke="#c9cbdc" stroke-width="4"/>
+    <path d="M-7-6h14M-7 2h14M-7 10h8" stroke="#c9cbdc" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -31,30 +31,16 @@ section h2 img{
         transform: rotate(360deg); /* Rotate to 360 degrees (full circle) */
       }
   }
+  /* Only the start point is defined; the animation ends at the element's
+     own left/top from the Tailwind classes, so it lands correctly at every breakpoint. */
   @keyframes coming {
     0% {
-        /* // opacity: 0.5; */
         left: 0rem;
-        top:15rem; /* Start from a position farther to the left */
-      }
-      100% {
-        /* // opacity: 1; */
-        top:15rem; /* Start from a position farther to the left */
-
-        left: 13rem; /* Move to the target position */
       }
   }
     @keyframes coming-small {
       0% {
-          /* // opacity: 0.5; */
           left: -2rem;
-          top:9rem; /* Start from a position farther to the left */
-        }
-        100% {
-          /* // opacity: 1; */
-          top:9rem; /* Start from a position farther to the left */
-  
-          left: 1rem; /* Move to the target position */
         }
     }
     @keyframes coming-smaller {

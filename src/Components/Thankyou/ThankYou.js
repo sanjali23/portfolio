@@ -19,21 +19,13 @@ const ThankYou = () => {
       <div class="thankyou-marquee">
         <div class="thankyou-track">
           <div class="thankyou-content flex">
-            &nbsp;&nbsp;&nbsp;Thank you for visiting my digital
-            realm&nbsp;&nbsp;&nbsp;
-            <img className="w-3" src="/star.svg" /> &nbsp;&nbsp;&nbsp;Thank you
-            for visiting my digital realm &nbsp;&nbsp;&nbsp;
-            <img className="w-3" src="/star.svg" />
-            &nbsp; Thank you for visiting my digital realm &nbsp;&nbsp;&nbsp;{" "}
-            <img className="w-3" src="/star.svg" /> &nbsp;&nbsp;&nbsp;Thank you
-            for visiting my digital realm&nbsp;&nbsp;&nbsp;{" "}
-            <img className="w-3" src="/star.svg" /> &nbsp;&nbsp;&nbsp;Thank you
-            for visiting my digital realm &nbsp;&nbsp;&nbsp;{" "}
-            <img className="w-3" src="/star.svg" />
-            &nbsp;&nbsp;&nbsp; Thank you for visiting my digital
-            realm&nbsp;&nbsp;&nbsp;
-            <img className="w-3" src="/star.svg" />
-            &nbsp;&nbsp;&nbsp; Thank you for visiting my digital realm
+            {/* 8 identical copies: the track scrolls -50%, so an even count loops seamlessly */}
+            {Array.from({ length: 8 }).map((_, i) => (
+              <React.Fragment key={i}>
+                &nbsp;&nbsp;&nbsp;Got an idea? Let's make it real&nbsp;&nbsp;&nbsp;
+                <img className="w-3" src="/star.svg" alt="" />
+              </React.Fragment>
+            ))}
           </div>
         </div>
       </div>

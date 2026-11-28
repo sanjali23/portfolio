@@ -1,7 +1,6 @@
 import React from 'react';
 import Hero from '../Components/Hero/Hero';
 import ThankYou from '../Components/Thankyou/ThankYou';
-import Marque from '../Components/Marque/Marque';
 import Project from '../Components/Projects/Project';
 import Description from '../Components/Description/Description';
 import SkillGrid from '../Components/SkillGrid/SkillGrid';

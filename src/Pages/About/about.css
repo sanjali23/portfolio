@@ -4,3 +4,13 @@
         line-height: 180%;
     }
 }
+/* Laptop widths: the box beside the photo is narrow, so tighten the type to keep it inside */
+@media (min-width:1024px) and (max-width:1365px){
+    h4.about-text{
+        font-size: 24px;
+    }
+    p.about-text{
+        font-size: 18px;
+        line-height: 180%;
+    }
+}

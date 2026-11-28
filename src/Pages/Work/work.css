@@ -11,14 +11,14 @@ section {
 		}
 		.div-wrap {
 			.work-head{
-				
+				/* Same box as .accordions so the heading lines up with them on wide screens */
+				margin-inline: auto;
+				width: min(1200px, 100%);
 				
 				p{
 				font-size: 42px;
-				margin-left: 20px;
 				@media (max-width: 500px){
                 font-size: 24px;
-				margin-left: 0px;
 				br{
 					display: none;
 				}

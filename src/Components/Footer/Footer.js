@@ -1,7 +1,10 @@
 import React, { useState, useEffect } from "react";
 import "./footer.css";
+
+// Rotating footer phrases (constant, so it lives outside the component)
+const texts = ["Just Say hi!", "Enquire..", "Collaborate"];
+
 const Footer = () => {
-  const texts = ["Just Say hi!", "Enquire..", "Collaborate"];
   const [currentTextIndex, setCurrentTextIndex] = useState(0);
 
   useEffect(() => {
@@ -24,7 +27,7 @@ const Footer = () => {
           {texts.map((text, index) => (
             <p
               key={index}
-              className={`font-syne g:text-5xl md:text-5xl text-2xl gradient font-bold change-text ${
+              className={`font-syne lg:text-5xl md:text-5xl text-2xl gradient font-bold change-text ${
                 index === currentTextIndex ? "visible" : "hidden"
               }`}
             >
@@ -48,7 +51,7 @@ const Footer = () => {
         >
           {" "}
           <span class="flex items-center gap-4">
-            <p class="font-syne whitespace-nowrap">sanjalisahu100@gmail.com</p>
+            <p class="font-syne whitespace-nowrap text-sm sm:text-xl">sanjalisahu100@gmail.com</p>
           </span>
         </a>
       </div>
@@ -56,9 +59,10 @@ const Footer = () => {
         <a href="/">
           <span className="anchor-hover">@SANJALI SAHU</span>
         </a>
-        <div className="flex gap-6">
+        <div className="flex gap-3 sm:gap-6">
           <a
             target="_blank"
+            rel="noopener noreferrer"
             href="https://www.linkedin.com/in/-sanjalisahu/"
             className="anchor-hover"
           >

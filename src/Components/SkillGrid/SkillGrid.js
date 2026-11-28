@@ -8,14 +8,14 @@ const SkillGrid = () => {
           <div class="section-container rounded-xl ">
             <div class="box-container rounded-xl ">
               <div class="box head heading-wrapper lg:pl-0 md:pl-8 pl-4 rounded-xl">
-                <h1 className="font-bold font-russo lg:text-8xl md:text-5xl ">
+                <h1 className="font-bold font-russo text-xl md:text-5xl lg:text-6xl xl:text-8xl">
                   Technical Skills
                 </h1>
               </div>
               <div class="box logo ">
                 {/* <img class="back" src="https://i.imgur.com/riBjdZ5.png" alt=""/> */}
                 {/* <img class="fore-tr" src="https://i.imgur.com/8NauMMs.png" alt=""/> */}
-                <div className="text-white flex justify-center items-center font-russo lg:text-4xl md:text-3xl font-bold">
+                <div className="text-white flex justify-center items-center font-russo text-xs xs:text-sm sm:text-base md:text-3xl lg:text-4xl font-bold">
                   <h5>ReactJS</h5>
                 </div>
               </div>
@@ -28,14 +28,14 @@ const SkillGrid = () => {
               <div class="box logo">
                 {/* <img class="back" src="https://i.imgur.com/riBjdZ5.png" alt=""/>
                         <img class="fore-tl" src="https://i.imgur.com/8NauMMs.png" alt=""/> */}
-                <div className="text-white flex justify-center items-center font-russo lg:text-4xl md:text-3xl font-bold">
+                <div className="text-white flex justify-center items-center font-russo text-xs xs:text-sm sm:text-base md:text-3xl lg:text-4xl font-bold">
                   <h5>NextJS</h5>
                 </div>
               </div>
               <div class="box logo">
                 {/* <img class="back" src="https://i.imgur.com/riBjdZ5.png" alt=""/>
                         <img class="fore-tr" src="https://i.imgur.com/8NauMMs.png" alt=""/> */}
-                <div className="text-white flex justify-center items-center font-russo lg:text-4xl md:text-3xl font-bold">
+                <div className="text-white flex justify-center items-center font-russo text-xs xs:text-sm sm:text-base md:text-3xl lg:text-4xl font-bold">
                   <h5>NodeJS</h5>
                 </div>
               </div>
@@ -45,7 +45,7 @@ const SkillGrid = () => {
               <div class="box logo">
                 {/* <img class="back" src="https://i.imgur.com/riBjdZ5.png" alt=""/>
                         <img class="fore-tr" src="https://i.imgur.com/8NauMMs.png" alt=""/> */}
-                <div className="text-white flex justify-center items-center font-russo lg:text-4xl md:text-3xl font-bold">
+                <div className="text-white flex justify-center items-center font-russo text-xs xs:text-sm sm:text-base md:text-3xl lg:text-4xl font-bold">
                   <h5>ExpressJS</h5>
                 </div>
               </div>
@@ -58,7 +58,7 @@ const SkillGrid = () => {
               <div class="box logo">
                 {/* <img class="back" src="https://i.imgur.com/riBjdZ5.png" alt=""/>
                         <img class="fore-tl" src="https://i.imgur.com/8NauMMs.png" alt=""/> */}
-                <div className="text-white flex justify-center items-center font-russo lg:text-4xl md:text-3xl font-bold">
+                <div className="text-white flex justify-center items-center font-russo text-xs xs:text-sm sm:text-base md:text-3xl lg:text-4xl font-bold">
                   <h5>MongoDB</h5>
                 </div>
               </div>
@@ -68,14 +68,14 @@ const SkillGrid = () => {
               <div class="box logo">
                 {/* <img class="back" src="https://i.imgur.com/riBjdZ5.png" alt=""/>
                         <img class="fore-tl" src="https://i.imgur.com/8NauMMs.png" alt=""/> */}
-                <div className="text-white flex justify-center items-center font-russo lg:text-4xl md:text-3xl font-bold">
+                <div className="text-white flex justify-center items-center font-russo text-xs xs:text-sm sm:text-base md:text-3xl lg:text-4xl font-bold">
                   <h5>MySQL</h5>
                 </div>
               </div>
               <div class="box logo left-bottom">
                 {/* <img class="back" src="https://i.imgur.com/riBjdZ5.png" alt=""/>
                         <img class="fore-tl" src="https://i.imgur.com/8NauMMs.png" alt=""/> */}
-                <div className="text-white flex justify-center items-center font-russo lg:text-4xl md:text-3xl font-bold">
+                <div className="text-white flex justify-center items-center font-russo text-xs xs:text-sm sm:text-base md:text-3xl lg:text-4xl font-bold">
                   <h5 className="md:pl-8 pl-3 lg:pl-0">Tailwind CSS</h5>
                 </div>
               </div>
@@ -87,8 +87,8 @@ const SkillGrid = () => {
               <div class="box logo">
                 {/* <img class="back" src="https://i.imgur.com/riBjdZ5.png" alt=""/>
                         <img class="fore-tl" src="https://i.imgur.com/8NauMMs.png" alt=""/> */}
-                <div className="text-white flex justify-center items-center font-russo lg:text-4xl md:text-3xl font-bold">
-                  <h5>SCSS</h5>
+                <div className="text-white flex justify-center items-center font-russo text-xs xs:text-sm sm:text-base md:text-3xl lg:text-4xl font-bold">
+                  <h5>Python</h5>
                 </div>
               </div>
               <div class="box illus illus5 right-bottom">

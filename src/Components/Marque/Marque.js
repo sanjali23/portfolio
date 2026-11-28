@@ -15,7 +15,7 @@ const Marque = () => {
     <div className='main-container'>
     <div class="marquee mt-4 md:mt-0 lg:mt-0">
     <div class="track">
-      <div class="content text-white  font-syne font-extrabold">&nbsp;NEXTJS • REACT • NODEJS • EXPRESS • MYSQL • MONGODB • TAILWIND CSS • SCSS</div>
+      <div class="content text-white  font-syne font-extrabold">&nbsp;NEXTJS • REACT • NODEJS • EXPRESS • MONGODB • MYSQL • PYTHON • LANGGRAPH • LANGCHAIN • MCP • PLAYWRIGHT • GSAP • TAILWIND CSS</div>
     </div>
   </div>
   </div>

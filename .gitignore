@@ -37,3 +37,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Original full-size profile photos; only the generated profile-main.jpg is used by the site
+/src/assets/profile/*
+!/src/assets/profile/profile-main.jpg

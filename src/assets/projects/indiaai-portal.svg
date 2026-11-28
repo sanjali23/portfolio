@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustration: a news and publications portal layout">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b68df"/>
+      <stop offset="1" stop-color="#7f3ba6"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b4290"/>
+      <stop offset="1" stop-color="#5a2a78"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="36" fill="#1a1b23"/>
+
+  <!-- Page -->
+  <g transform="translate(60 50)">
+    <rect width="680" height="500" rx="20" fill="#f4f5fb"/>
+    <!-- Header -->
+    <path d="M0 20a20 20 0 0 1 20-20h640a20 20 0 0 1 20 20v44H0z" fill="#ffffff"/>
+    <circle cx="36" cy="32" r="14" fill="url(#g)"/>
+    <rect x="58" y="26" width="70" height="12" rx="6" fill="#2c2e3a"/>
+    <rect x="330" y="27" width="50" height="10" rx="5" fill="#8a8da3"/>
+    <rect x="396" y="27" width="60" height="10" rx="5" fill="#8a8da3"/>
+    <rect x="472" y="27" width="70" height="10" rx="5" fill="#8a8da3"/>
+    <rect x="574" y="18" width="84" height="28" rx="14" fill="url(#g)"/>
+
+    <!-- Hero slider -->
+    <rect x="24" y="84" width="632" height="170" rx="14" fill="url(#hero)"/>
+    <circle cx="560" cy="140" r="60" fill="#ffffff" fill-opacity="0.08"/>
+    <circle cx="600" cy="200" r="34" fill="#ffffff" fill-opacity="0.08"/>
+    <rect x="56" y="122" width="70" height="16" rx="8" fill="#d3d7ff"/>
+    <rect x="56" y="152" width="320" height="18" rx="9" fill="#ffffff"/>
+    <rect x="56" y="180" width="240" height="18" rx="9" fill="#ffffff" fill-opacity="0.85"/>
+    <rect x="56" y="214" width="180" height="9" rx="4.5" fill="#ffffff" fill-opacity="0.5"/>
+    <!-- Slider arrows + dots -->
+    <circle cx="44" cy="169" r="0" fill="none"/>
+    <g fill="#ffffff">
+      <circle cx="318" cy="238" r="5"/>
+      <circle cx="340" cy="238" r="5" fill-opacity="0.45"/>
+      <circle cx="362" cy="238" r="5" fill-opacity="0.45"/>
+    </g>
+
+    <!-- Section tabs -->
+    <rect x="24" y="274" width="80" height="24" rx="12" fill="#2c2e3a"/>
+    <rect x="114" y="274" width="100" height="24" rx="12" fill="none" stroke="#c9cbdc" stroke-width="2"/>
+    <rect x="224" y="274" width="90" height="24" rx="12" fill="none" stroke="#c9cbdc" stroke-width="2"/>
+
+    <!-- Article cards -->
+    <g>
+      <rect x="24" y="314" width="200" height="140" rx="12" fill="#ffffff"/>
+      <rect x="24" y="314" width="200" height="70" rx="12" fill="#c9cdf5"/>
+      <rect x="38" y="398" width="150" height="9" rx="4.5" fill="#2c2e3a"/>
+      <rect x="38" y="416" width="120" height="9" rx="4.5" fill="#8a8da3"/>
+      <rect x="38" y="434" width="60" height="7" rx="3.5" fill="#5b68df"/>
+
+      <rect x="240" y="314" width="200" height="140" rx="12" fill="#ffffff"/>
+      <rect x="240" y="314" width="200" height="70" rx="12" fill="#dccbee"/>
+      <rect x="254" y="398" width="160" height="9" rx="4.5" fill="#2c2e3a"/>
+      <rect x="254" y="416" width="110" height="9" rx="4.5" fill="#8a8da3"/>
+      <rect x="254" y="434" width="60" height="7" rx="3.5" fill="#5b68df"/>
+
+      <rect x="456" y="314" width="200" height="140" rx="12" fill="#ffffff"/>
+      <rect x="456" y="314" width="200" height="70" rx="12" fill="#c9e3f5"/>
+      <rect x="470" y="398" width="140" height="9" rx="4.5" fill="#2c2e3a"/>
+      <rect x="470" y="416" width="130" height="9" rx="4.5" fill="#8a8da3"/>
+      <rect x="470" y="434" width="60" height="7" rx="3.5" fill="#5b68df"/>
+    </g>
+
+    <!-- Pagination -->
+    <g transform="translate(250 468)">
+      <rect width="26" height="22" rx="6" fill="url(#g)"/>
+      <rect x="34" width="26" height="22" rx="6" fill="#ffffff" stroke="#c9cbdc"/>
+      <rect x="68" width="26" height="22" rx="6" fill="#ffffff" stroke="#c9cbdc"/>
+      <rect x="102" width="26" height="22" rx="6" fill="#ffffff" stroke="#c9cbdc"/>
+      <path d="M150 6l6 5-6 5" stroke="#5c5f72" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Live badge -->
+  <g transform="translate(620 30)">
+    <rect width="140" height="44" rx="22" fill="#23242e" stroke="url(#g)" stroke-width="3"/>
+    <circle cx="28" cy="22" r="8" fill="#ff5b6b"/>
+    <circle cx="28" cy="22" r="14" fill="none" stroke="#ff5b6b" stroke-opacity="0.5" stroke-width="3"/>
+    <rect x="52" y="16" width="66" height="12" rx="6" fill="#e8e9f5"/>
+  </g>
+</svg>

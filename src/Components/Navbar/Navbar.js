@@ -1,11 +1,10 @@
 import React, { useState, useEffect } from "react";
 import "./navbar.css";
-import profilePic from "../../assets/profile.jpeg";
+import profilePic from "../../assets/profile/profile-main.jpg";
 
 const Navbar = () => {
   const [isNavOpen, setIsNavOpen] = useState(false);
   const [isVisible, setIsVisible] = useState(true);
-  let scrollTimeout;
   const toggleNav = () => {
     setIsNavOpen(!isNavOpen);
   };
@@ -29,6 +28,8 @@ const Navbar = () => {
     // }
   };
   useEffect(() => {
+    // Kept inside the effect so the timer id survives between scroll events
+    let scrollTimeout;
     const handleScroll = () => {
       // Hide navbar while scrolling
       setIsVisible(false);
@@ -57,15 +58,16 @@ const Navbar = () => {
         <a href="/" className="bttn bttn-primary">
           {" "}
           <span className="flex items-center gap-4">
-            <img className="h-7 w-7 rounded-full" src={profilePic} />
+            <img className="h-7 w-7 rounded-full object-cover object-top" src={profilePic} alt="" />
             <p className="font-syne whitespace-nowrap">SANJALI SAHU</p>
           </span>
         </a>
       </button>
       <a href="/">
         <img
-          className="lg:hidden md:hidden flex h-16 w-16 rounded-full"
+          className="lg:hidden md:hidden flex h-16 w-16 rounded-full object-cover object-top"
           src={profilePic}
+          alt="Sanjali Sahu – home"
         />
       </a>
       <div className="text-sm font-medium items-center tracking-widest uppercase font-syne text-white md:flex lg:flex hidden lg:gap-12 md:gap-12 gap-4">
@@ -112,6 +114,7 @@ const Navbar = () => {
               </a>
               <a
                 target="_blank"
+                rel="noopener noreferrer"
                 href="https://www.linkedin.com/in/-sanjalisahu/"
               >
                 <span className=" ">linkedin</span>

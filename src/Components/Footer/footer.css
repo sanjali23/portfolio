@@ -1,6 +1,12 @@
 .footer{
     letter-spacing: 3.5px;
 }
+/* Tighter tracking so the footer links fit on very small phones */
+@media (max-width:374px){
+    .footer{
+        letter-spacing: 1.5px;
+    }
+}
 .footer-section{
     padding: 1.5rem 6rem;
     @media (max-width:640px){
